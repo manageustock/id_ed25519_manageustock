@@ -71,7 +71,7 @@ function goBack() {
     exit;
         }
 
-    $secretKey = "6LdSJ5AsAAAAAOJUBOfYzfB5_FXDaPNkoKHL8rc9";
+    $secretKey = "6LdiTZAsAAAAANB9q48aXJ9Y7BLqDRYpwWwZPEK1";
         $ip = $_SERVER['REMOTE_ADDR'];
         // post request to server
         $url = 'https://www.google.com/recaptcha/api/siteverify?secret=' . urlencode($secretKey) .  '&response=' . urlencode($captcha);

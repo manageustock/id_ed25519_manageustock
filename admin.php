@@ -151,7 +151,7 @@ function closeNav2() {
     <label for="psw"><b>Şifre</b></label>
     <input type="password" placeholder="Enter Password" name="psw" id="psw" class="inputtextst">
        <div class="g-recaptcha" style="transform: scale(0.77);-webkit-transform: scale(0.77); transform-origin: 0 0;
--webkit-transform-origin: 0 0;" data-theme="light" data-sitekey="6LemsP0pAAAAAHMT75XXrlw69_t_oRNWxlwURsNW"></div>
+-webkit-transform-origin: 0 0;" data-theme="light" data-sitekey="6Ld4OpAsAAAAAIIFAJH-kbU9nSIpEvHDrcJbNLUQ"></div>
           <div id="g-recaptcha-error3"></div> 
     <button type="submit" class="buttonsubmitform">Giriş</button>
   </div>
